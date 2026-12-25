@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Aura Voz",
+  "description": "Asistente de voz inteligente con reconocimiento de lenguaje natural, brillo fluido en los bordes y compatibilidad con asistente digital de Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

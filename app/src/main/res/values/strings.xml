@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Aura Voz</string>
+    <string name="assistant_subtitle">Asistente de voz inteligente</string>
+    <string name="state_idle">En espera</string>
+    <string name="state_listening">Escuchando…</string>
+    <string name="state_processing">Procesando orden…</string>
+    <string name="state_speaking">Respondiendo…</string>
+    <string name="power_button_hint">Mantén o pulsa el botón lateral</string>
+    <string name="power_button_cd">Botón lateral de encendido para activar Aura Voz</string>
+    <string name="mic_button_cd">Activar micrófono</string>
+    <string name="send_button_cd">Enviar orden de texto</string>
+    <string name="tts_toggle_on_cd">Silenciar respuesta por voz</string>
+    <string name="tts_toggle_off_cd">Activar respuesta por voz</string>
+    <string name="clear_chat_cd">Limpiar conversación</string>
+    <string name="assistant_settings_cd">Configurar como asistente digital</string>
+    <string name="input_placeholder">Escribe o dicta una orden natural…</string>
+    <string name="assistant_role_active">Asistente digital predeterminado activo</string>
+    <string name="assistant_role_inactive">Activar como asistente digital de Android</string>
+    <string name="assistant_role_action">Configurar</string>
+    <string name="mic_permission_needed">Permite el acceso al micrófono para hablar con Aura Voz.</string>
+    <string name="mic_permission_grant">Conceder permiso</string>
+    <string name="empty_hero_title">¿En qué te ayudo hoy?</string>
+    <string name="empty_hero_body">Pulsa el botón lateral iluminado o usa el micrófono para hablar con fluidez natural.</string>
+</resources>
